@@ -1,39 +1,44 @@
 # Unit regular tetrahedra in the smallest cube 把 n 个正四面体装进最小的立方体
 
-**Preliminary results, search still running. 阶段性结果，搜索仍在进行。**
+**Search paused on 2026-12-23, not converged: 12 of the 38 values of n still improved by more than 0.01% in the last full round, so smaller cubes very likely exist. 搜索已于 2026-12-23 暂停，还没有收敛：最后一整轮里，38 个 n 中仍有 12 个改进超过万分之一，所以很可能还有更小的立方体。**
 
 Pack n non-overlapping regular tetrahedra of edge length 1 (any translation and rotation) into a cube of side s; make s as small as possible.
 把 n 个棱长为 1 的正四面体装进边长为 s 的立方体，可以任意平移和旋转，内部不能重叠，s 越小越好。
 
-24 values of n between 13 and 50 improve on the best public values we know of (checked 2026-12-23).
-在 n=13 到 50 里，有 24 个 n 优于我们查到的公开最好值（核对日期 2026-12-23）。
+29 values of n between 13 and 50 improve on the best public values we know of (checked 2026-12-23).
+在 n=13 到 50 里，有 29 个 n 优于我们查到的公开最好值（核对日期 2026-12-23）。
 
 | n | previous best 原公开最好 | source 来源 | this work 本项目 | improvement 改进 | density 密度 |
 |---|---|---|---|---|---|
 | 14 | 1.49684 | platonic-packing | 1.4934895444 | 0.224% | 49.5% |
 | 18 | 1.60258 | Friedman | 1.6023227145 | 0.016% | 51.6% |
 | 19 | 1.62245 | Friedman | 1.6208908888 | 0.096% | 52.6% |
-| 22 | 1.67652 | platonic-packing | 1.6760403646 | 0.029% | 55.1% |
-| 23 | 1.71487 | Friedman | 1.6873941134 | 1.602% | 56.4% |
+| 21 | 1.65579 | platonic-packing | 1.6519487340 | 0.232% | 54.9% |
+| 22 | 1.67652 | platonic-packing | 1.6692378353 | 0.434% | 55.7% |
+| 23 | 1.71487 | Friedman | 1.6871457088 | 1.617% | 56.4% |
 | 24 | 1.72649 | Friedman | 1.7016655138 | 1.438% | 57.4% |
 | 26 | 1.77297 | Friedman | 1.7597076639 | 0.748% | 56.2% |
-| 30 | 1.84993 | Friedman | 1.8453643581 | 0.247% | 56.3% |
-| 31 | 1.91877 | platonic-packing | 1.8769409589 | 2.180% | 55.3% |
-| 32 | 1.91877 | platonic-packing | 1.8855960017 | 1.729% | 56.3% |
-| 36 | 1.95814 | platonic-packing | 1.9511283104 | 0.358% | 57.1% |
-| 37 | 1.98388 | platonic-packing | 1.9732028220 | 0.538% | 56.8% |
-| 38 | 1.99819 | platonic-packing | 1.9784854736 | 0.986% | 57.8% |
-| 39 | 2.01709 | platonic-packing | 2.0165044907 | 0.029% | 56.1% |
-| 40 | 2.03795 | platonic-packing | 2.0252114578 | 0.625% | 56.8% |
-| 41 | 2.05175 | platonic-packing | 2.0436194521 | 0.396% | 56.6% |
-| 43 | 2.14786 | platonic-packing | 2.0800776129 | 3.156% | 56.3% |
-| 44 | 2.16029 | platonic-packing | 2.0863796687 | 3.421% | 57.1% |
-| 45 | 2.16478 | platonic-packing | 2.0971663110 | 3.123% | 57.5% |
+| 30 | 1.84993 | Friedman | 1.8392666868 | 0.576% | 56.8% |
+| 31 | 1.91877 | platonic-packing | 1.8739816260 | 2.334% | 55.5% |
+| 32 | 1.91877 | platonic-packing | 1.8841970328 | 1.802% | 56.4% |
+| 33 | 1.92036 | platonic-packing | 1.9028870036 | 0.910% | 56.4% |
+| 34 | 1.92534 | platonic-packing | 1.9171474983 | 0.426% | 56.9% |
+| 35 | 1.93977 | platonic-packing | 1.9352278627 | 0.234% | 56.9% |
+| 36 | 1.95814 | platonic-packing | 1.9491989741 | 0.457% | 57.3% |
+| 37 | 1.98388 | platonic-packing | 1.9651281439 | 0.945% | 57.5% |
+| 38 | 1.99819 | platonic-packing | 1.9784490343 | 0.988% | 57.8% |
+| 39 | 2.01709 | platonic-packing | 2.0025609690 | 0.720% | 57.2% |
+| 40 | 2.03795 | platonic-packing | 2.0163656890 | 1.059% | 57.5% |
+| 41 | 2.05175 | platonic-packing | 2.0411437169 | 0.517% | 56.8% |
+| 42 | 2.07112 | platonic-packing | 2.0679710840 | 0.152% | 56.0% |
+| 43 | 2.14786 | platonic-packing | 2.0755202223 | 3.368% | 56.7% |
+| 44 | 2.16029 | platonic-packing | 2.0849374082 | 3.488% | 57.2% |
+| 45 | 2.16478 | platonic-packing | 2.0947457657 | 3.235% | 57.7% |
 | 46 | 2.19511 | platonic-packing | 2.1035678067 | 4.170% | 58.2% |
-| 47 | 2.20532 | platonic-packing | 2.1326986634 | 3.293% | 57.1% |
-| 48 | 2.22456 | platonic-packing | 2.1453677209 | 3.560% | 57.3% |
-| 49 | 2.24379 | platonic-packing | 2.1615634793 | 3.665% | 57.2% |
-| 50 | 2.24877 | platonic-packing | 2.1808844260 | 3.019% | 56.8% |
+| 47 | 2.20532 | platonic-packing | 2.1272084072 | 3.542% | 57.5% |
+| 48 | 2.22456 | platonic-packing | 2.1437183558 | 3.634% | 57.4% |
+| 49 | 2.24379 | platonic-packing | 2.1593961897 | 3.761% | 57.3% |
+| 50 | 2.24877 | platonic-packing | 2.1808844147 | 3.019% | 56.8% |
 
 "Previous best" is the smaller of [Erich Friedman's Packing Center](https://erich-friedman.github.io/packing/tetincub/) and [platonic-packing](https://github.com/alejandrozu/platonic-packing), truncated to 5 decimals.
 “原公开最好”取上面两个来源中较小的一个，截断到 5 位小数。
@@ -42,6 +47,7 @@ Pack n non-overlapping regular tetrahedra of edge length 1 (any translation and 
 
 - Each s is a rigorous upper bound: the certificate gives exact rational coordinates, checked with exact arithmetic. 每个 s 都是严格的上界：证书是精确有理坐标，用精确算术检查。
 - Nothing here is proved optimal. 没有证明任何一个是最优解。
+- An earlier version (24 values of n, submitted on 2026-12-23) was re-checked by the maintainer of platonic-packing with that project's own two checkers and listed as preliminary: [issue #257](https://github.com/alejandrozu/platonic-packing/issues/257). The values improved after that have only been checked with the two verifiers here. 较早的一版（24 个 n，2026-12-23 提交）已由 platonic-packing 维护者用对方自己的两个检查器复核，并初步收录，见 issue #257。之后改进的数值目前只经过本仓库的两个验证器。
 
 ## Verify 验证
 

@@ -1,5 +1,6 @@
 # 用法 round3.sh 轮次 : 两段 GPU 搜索 + CPU 去块再压紧; GPU 搜完即停压紧, 然后自动做证书和双验证
 cd "$(dirname "$0")/.."; export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1; R=$1
+bash tet/memguard.sh $$ > tet/logs/r${R}_mem.log 2>&1 &
 .venv/bin/python tet/snap.py save $R
 nice .venv/bin/python tet/sweep.py $R ${2:-13} ${3:-34} > tet/logs/r${R}_a.log 2>&1 & A=$!
 nice .venv/bin/python tet/sweep.py $R ${4:-35} ${5:-50} > tet/logs/r${R}_b.log 2>&1 & B=$!
