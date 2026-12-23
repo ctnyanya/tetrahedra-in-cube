@@ -5,20 +5,13 @@
 Pack n non-overlapping regular tetrahedra of edge length 1 (any translation and rotation) into a cube of side s; make s as small as possible.
 把 n 个棱长为 1 的正四面体装进边长为 s 的立方体，可以任意平移和旋转，内部不能重叠，s 越小越好。
 
-29 values of n between 13 and 50 improve on the best public values we know of (checked 2026-12-23).
-在 n=13 到 50 里，有 29 个 n 优于我们查到的公开最好值（核对日期 2026-12-23）。
+22 values of n between 13 and 50 improve on the best public values we know of (checked 2026-12-23).
+在 n=13 到 50 里，有 22 个 n 优于我们查到的公开最好值（核对日期 2026-12-23）。
 
 | n | previous best 原公开最好 | source 来源 | this work 本项目 | improvement 改进 | density 密度 |
 |---|---|---|---|---|---|
-| 14 | 1.49684 | platonic-packing | 1.4934895444 | 0.224% | 49.5% |
-| 18 | 1.60258 | Friedman | 1.6023227145 | 0.016% | 51.6% |
-| 19 | 1.62245 | Friedman | 1.6208908888 | 0.096% | 52.6% |
-| 21 | 1.65579 | platonic-packing | 1.6519487340 | 0.232% | 54.9% |
-| 22 | 1.67652 | platonic-packing | 1.6692378353 | 0.434% | 55.7% |
+| 21 | 1.65364 | Friedman | 1.6519487340 | 0.102% | 54.9% |
 | 23 | 1.71487 | Friedman | 1.6871457088 | 1.617% | 56.4% |
-| 24 | 1.72649 | Friedman | 1.7016655138 | 1.438% | 57.4% |
-| 26 | 1.77297 | Friedman | 1.7597076639 | 0.748% | 56.2% |
-| 30 | 1.84993 | Friedman | 1.8392666868 | 0.576% | 56.8% |
 | 31 | 1.91877 | platonic-packing | 1.8739816260 | 2.334% | 55.5% |
 | 32 | 1.91877 | platonic-packing | 1.8841970328 | 1.802% | 56.4% |
 | 33 | 1.92036 | platonic-packing | 1.9028870036 | 0.910% | 56.4% |
@@ -31,14 +24,17 @@ Pack n non-overlapping regular tetrahedra of edge length 1 (any translation and 
 | 40 | 2.03795 | platonic-packing | 2.0163656890 | 1.059% | 57.5% |
 | 41 | 2.05175 | platonic-packing | 2.0411437169 | 0.517% | 56.8% |
 | 42 | 2.07112 | platonic-packing | 2.0679710840 | 0.152% | 56.0% |
-| 43 | 2.14786 | platonic-packing | 2.0755202223 | 3.368% | 56.7% |
+| 43 | 2.14786 | platonic-packing | 2.0755179806 | 3.368% | 56.7% |
 | 44 | 2.16029 | platonic-packing | 2.0849374082 | 3.488% | 57.2% |
 | 45 | 2.16478 | platonic-packing | 2.0947457657 | 3.235% | 57.7% |
 | 46 | 2.19511 | platonic-packing | 2.1035678067 | 4.170% | 58.2% |
 | 47 | 2.20532 | platonic-packing | 2.1272084072 | 3.542% | 57.5% |
-| 48 | 2.22456 | platonic-packing | 2.1437183558 | 3.634% | 57.4% |
+| 48 | 2.22456 | platonic-packing | 2.1437183464 | 3.634% | 57.4% |
 | 49 | 2.24379 | platonic-packing | 2.1593961897 | 3.761% | 57.3% |
 | 50 | 2.24877 | platonic-packing | 2.1808844147 | 3.019% | 56.8% |
+
+Some of our earlier values were matched or beaten by Julien Jacquet on Friedman's page on 22 and 23 December 2026 (n = 14, 18, 19, 20, 22, 24, 26, 28, 29, 30) and are no longer listed.
+我们较早的一部分数值已被 Julien Jacquet 追平或超过（n = 14、18、19、20、22、24、26、28、29、30），不再列出。
 
 "Previous best" is the smaller of [Erich Friedman's Packing Center](https://erich-friedman.github.io/packing/tetincub/) and [platonic-packing](https://github.com/alejandrozu/platonic-packing), truncated to 5 decimals.
 “原公开最好”取上面两个来源中较小的一个，截断到 5 位小数。
