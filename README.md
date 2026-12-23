@@ -5,21 +5,18 @@
 Pack n non-overlapping regular tetrahedra of edge length 1 (any translation and rotation) into a cube of side s; make s as small as possible.
 把 n 个棱长为 1 的正四面体装进边长为 s 的立方体，可以任意平移和旋转，内部不能重叠，s 越小越好。
 
-27 values of n between 13 and 50 improve on the best public values we know of (checked 2026-12-22).
-在 n=13 到 50 里，有 27 个 n 优于我们查到的公开最好值（核对日期 2026-12-22）。
+24 values of n between 13 and 50 improve on the best public values we know of (checked 2026-12-23).
+在 n=13 到 50 里，有 24 个 n 优于我们查到的公开最好值（核对日期 2026-12-23）。
 
 | n | previous best 原公开最好 | source 来源 | this work 本项目 | improvement 改进 | density 密度 |
 |---|---|---|---|---|---|
 | 14 | 1.49684 | platonic-packing | 1.4934895444 | 0.224% | 49.5% |
 | 18 | 1.60258 | Friedman | 1.6023227145 | 0.016% | 51.6% |
 | 19 | 1.62245 | Friedman | 1.6208908888 | 0.096% | 52.6% |
-| 20 | 1.63926 | Friedman | 1.6331929377 | 0.370% | 54.1% |
 | 22 | 1.67652 | platonic-packing | 1.6760403646 | 0.029% | 55.1% |
 | 23 | 1.71487 | Friedman | 1.6873941134 | 1.602% | 56.4% |
 | 24 | 1.72649 | Friedman | 1.7016655138 | 1.438% | 57.4% |
 | 26 | 1.77297 | Friedman | 1.7597076639 | 0.748% | 56.2% |
-| 28 | 1.82224 | Friedman | 1.8034554442 | 1.031% | 56.3% |
-| 29 | 1.82631 | Friedman | 1.8259762011 | 0.018% | 56.1% |
 | 30 | 1.84993 | Friedman | 1.8457904281 | 0.224% | 56.2% |
 | 31 | 1.91877 | platonic-packing | 1.8770293676 | 2.175% | 55.2% |
 | 32 | 1.91877 | platonic-packing | 1.8858057076 | 1.718% | 56.2% |
