@@ -17,23 +17,23 @@ Pack n non-overlapping regular tetrahedra of edge length 1 (any translation and 
 | 23 | 1.71487 | Friedman | 1.6873941134 | 1.602% | 56.4% |
 | 24 | 1.72649 | Friedman | 1.7016655138 | 1.438% | 57.4% |
 | 26 | 1.77297 | Friedman | 1.7597076639 | 0.748% | 56.2% |
-| 30 | 1.84993 | Friedman | 1.8457904281 | 0.224% | 56.2% |
-| 31 | 1.91877 | platonic-packing | 1.8770293676 | 2.175% | 55.2% |
-| 32 | 1.91877 | platonic-packing | 1.8858057076 | 1.718% | 56.2% |
-| 36 | 1.95814 | platonic-packing | 1.9527085879 | 0.277% | 57.0% |
-| 37 | 1.98388 | platonic-packing | 1.9732191416 | 0.537% | 56.8% |
+| 30 | 1.84993 | Friedman | 1.8453643581 | 0.247% | 56.3% |
+| 31 | 1.91877 | platonic-packing | 1.8769409589 | 2.180% | 55.3% |
+| 32 | 1.91877 | platonic-packing | 1.8855960017 | 1.729% | 56.3% |
+| 36 | 1.95814 | platonic-packing | 1.9511283104 | 0.358% | 57.1% |
+| 37 | 1.98388 | platonic-packing | 1.9732028220 | 0.538% | 56.8% |
 | 38 | 1.99819 | platonic-packing | 1.9784854736 | 0.986% | 57.8% |
-| 39 | 2.01709 | platonic-packing | 2.0165045172 | 0.029% | 56.1% |
+| 39 | 2.01709 | platonic-packing | 2.0165044907 | 0.029% | 56.1% |
 | 40 | 2.03795 | platonic-packing | 2.0252114578 | 0.625% | 56.8% |
-| 41 | 2.05175 | platonic-packing | 2.0468071313 | 0.241% | 56.3% |
-| 43 | 2.14786 | platonic-packing | 2.0804111016 | 3.140% | 56.3% |
+| 41 | 2.05175 | platonic-packing | 2.0436194521 | 0.396% | 56.6% |
+| 43 | 2.14786 | platonic-packing | 2.0800776129 | 3.156% | 56.3% |
 | 44 | 2.16029 | platonic-packing | 2.0863796687 | 3.421% | 57.1% |
-| 45 | 2.16478 | platonic-packing | 2.0971668824 | 3.123% | 57.5% |
+| 45 | 2.16478 | platonic-packing | 2.0971663110 | 3.123% | 57.5% |
 | 46 | 2.19511 | platonic-packing | 2.1035678067 | 4.170% | 58.2% |
-| 47 | 2.20532 | platonic-packing | 2.1491172631 | 2.549% | 55.8% |
-| 48 | 2.22456 | platonic-packing | 2.1456763913 | 3.546% | 57.3% |
-| 49 | 2.24379 | platonic-packing | 2.1751203273 | 3.060% | 56.1% |
-| 50 | 2.24877 | platonic-packing | 2.1870140837 | 2.746% | 56.3% |
+| 47 | 2.20532 | platonic-packing | 2.1326986634 | 3.293% | 57.1% |
+| 48 | 2.22456 | platonic-packing | 2.1453677209 | 3.560% | 57.3% |
+| 49 | 2.24379 | platonic-packing | 2.1615634793 | 3.665% | 57.2% |
+| 50 | 2.24877 | platonic-packing | 2.1808844260 | 3.019% | 56.8% |
 
 "Previous best" is the smaller of [Erich Friedman's Packing Center](https://erich-friedman.github.io/packing/tetincub/) and [platonic-packing](https://github.com/alejandrozu/platonic-packing), truncated to 5 decimals.
 “原公开最好”取上面两个来源中较小的一个，截断到 5 位小数。
