@@ -5,8 +5,8 @@
 Pack n non-overlapping regular tetrahedra of edge length 1 (any translation and rotation) into a cube of side s; make s as small as possible.
 把 n 个棱长为 1 的正四面体装进边长为 s 的立方体，可以任意平移和旋转，内部不能重叠，s 越小越好。
 
-22 values of n between 13 and 50 improve on the best public values we know of (checked 2026-12-23).
-在 n=13 到 50 里，有 22 个 n 优于我们查到的公开最好值（核对日期 2026-12-23）。
+**Update, 2026-12-23 22:10 (UTC+8): none of these values is a record any more.** Rodrigo Siboldi's values on Erich Friedman's page (last modified 2026-12-23 21:48 UTC+8) are smaller than ours for every n listed here, by 0.13% to 1.81%. The certificates remain valid upper bounds with exact coordinates. The table below compares with the best public values we knew at 20:35 that day, before that update.
+**2026-12-23 22:10 更新：这里的数值都不再是纪录。** Erich Friedman 页面当天 21:48 更新后，Rodrigo Siboldi 在下表每一个 n 上都比我们小 0.13% 到 1.81%。这些证书仍是有效的上界，带精确坐标。下表比较的是当天 20:35、那次更新之前的公开最好值。
 
 | n | previous best 原公开最好 | source 来源 | this work 本项目 | improvement 改进 | density 密度 |
 |---|---|---|---|---|---|
